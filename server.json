@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mirrorwolf202-arch/fitlink-ai",
+  "title": "FitLink AI",
+  "description": "Evidence-based robot vacuum accessory compatibility API for AI agents. Private pilot.",
+  "version": "0.5.0",
+  "websiteUrl": "https://fitlink-ai.onrender.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fitlink-ai.onrender.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key. Private pilot access required.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
